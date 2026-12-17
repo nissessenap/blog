@@ -135,7 +135,7 @@ During the CD stage of the tipeline we want to be able to push a commit to GitHu
 
 First we need to add an GitHub [deploykey][github_deploykeys].
 
-GitHub deploykey is a way for CI/CD systems to talk to GitHub using ssh keys. From a UX based os perfrom ssh-keygen and follow the instructions, if you already got a current ssh-keygen **don't** overwrite your current one.
+GitHub deploykey is a way for CI/CD systems to talk to GitHub using ssh keys. From a UX based os perform ssh-keygen and follow the instructions, if you already got a current ssh-keygen **don't** overwrite your current one.
 
 Go to your GitHub repo -> settings -> Deploy Keys and add your newly generated public key.
 
@@ -143,9 +143,9 @@ Go to your GitHub repo -> settings -> Deploy Keys and add your newly generated p
 
 #### Azure secret file
 
-Since the CD job needs to be able to push to our repo we need to add the private ssh-key to Azure. We will use a feature in Azure Pipeline called Secure files. This enabels us to save a file as a secret just as the name is hinting at.
+Since the CD job needs to be able to push to our repo we need to add the private ssh-key to Azure. We will use a feature in Azure Pipeline called Secure files. This enables us to save a file as a secret just as the name is hinting at.
 
-Open your Azure Pipeline -> Libary -> Secure files and add the private ssh-key.
+Open your Azure Pipeline -> Library -> Secure files and add the private ssh-key.
 {{< figure src="/img/blog/azure_hugo_ci/azure_priv_key.png" width="100%">}}
 
 The first time I ran my job i got an error saying my job didn't have access to the secure file.

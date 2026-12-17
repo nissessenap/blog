@@ -8,7 +8,7 @@ slug = ""
 categories = ["IT"]
 tags = ["IAC", "Terraform", "Godaddy"]
 title = "Infrastructure As Code Blog part 1 Godaddy with Terraform"
-description = "My first blog entry explaning how I use Terraform to handle Godaddy and the rest of my infrastructure"
+description = "My first blog entry explaining how I use Terraform to handle Godaddy and the rest of my infrastructure"
 +++
 
 ### Content
@@ -102,7 +102,7 @@ So after my long ramble lets go in to using Terraform to configure Godaddy.
 
 I assume that you already have installed Terraform and have some basic knowledge about it's syntax.
 There is no official Terraform plugin from Hashicorp as described in this [issue][github_gd_issue].
-But we are in luck the community have [created one][terrafrom_gd].
+But we are in luck the community have [created one][terraform_gd].
 For latest instructions on how to use the plugin please follow the [README][github_terraform_install_gd_api] in the repo.
 
 ### Setting up Godaddy API key
@@ -122,13 +122,13 @@ export GODADDY_API_SECRET=MyAPISecret0000000
 ### Download the current config
 
 If you followed my setup in [Hugo github CI using azure devops]({{< ref "/posts/azure_hugo_ci.md" >}}), you will also have a current setup.
-But since I'm a lazy person and the developer of the plugin have created the feature lets download the current config of to Terrafrom
+But since I'm a lazy person and the developer of the plugin have created the feature lets download the current config of to Terraform
 
 ```bash
 terraform import godaddy_domain_record.gd-runningit runningit.se
 ```
 
-I got the import statment from the README of the terraform plugin.
+I got the import statement from the README of the terraform plugin.
 But in short godaddy_domain_record is the plugin, gd-runningit is a random name and runningit.se is my domain that tells the Godaddy API where to look.
 
 This will create a terraform.tfstate file that should look something like this:
@@ -286,7 +286,7 @@ so lets see what happens in the future.
 
 [IAC_oreilly]: http://shop.oreilly.com/product/0636920039297.do
 [github_gd_issue]: https://github.com/hashicorp/terraform/issues/3673
-[terrafrom_gd]: https://github.com/n3integration/terraform-godaddy
+[terraform_gd]: https://github.com/n3integration/terraform-godaddy
 [gd_api_key]: https://developer.godaddy.com/keys/
 [github_terraform_install_gd_api]: https://github.com/n3integration/terraform-godaddy#api-key
 [gd_dev_doc]: https://developer.godaddy.com/getstarted
