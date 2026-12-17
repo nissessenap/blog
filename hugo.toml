@@ -1,7 +1,7 @@
 baseURL = "https://runningit.se/"
 title = "Running IT"
 theme = "hugo-coder"
-languageCode = "en-US"
+locale = "en-US"
 defaultContentLanguage = "en"
 enableRobotsTXT = true
 
