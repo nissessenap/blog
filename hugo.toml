@@ -43,27 +43,15 @@ weight = 2
 url = "https://www.linkedin.com/in/edvin-norling-54832135"
 
 [[params.social]]
-name = "Strava"
-icon = "fa-brands fa-strava fa-2x"
-weight = 3
-url = "https://www.strava.com/athletes/28887261"
-
-[[params.social]]
-name = "Instagram"
-icon = "fa-brands fa-instagram fa-2x"
-weight = 4
-url = "https://instagram.com/nisse_senap/"
-
-[[params.social]]
 name = "Email"
 icon = "fa-solid fa-envelope fa-2x"
-weight = 5
+weight = 3
 url = "mailto:edvin.norling@gmail.com"
 
 [[params.social]]
 name = "RSS"
 icon = "fa-solid fa-rss fa-2x"
-weight = 6
+weight = 4
 url = "https://runningit.se/index.xml"
 rel = "alternate"
 type = "application/rss+xml"
