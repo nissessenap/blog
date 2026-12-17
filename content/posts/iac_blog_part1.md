@@ -25,7 +25,7 @@ description = "My first blog entry explaining how I use Terraform to handle Goda
 
 ## Background
 
-As you know if you have read my [last blog entry ]({{< ref "/posts/azure_hugo_ci.md" >}}) I use GitHub to host my static page and Azure Pipeline for CI/CD.
+I use GitHub to host my static page and Azure Pipeline for CI/CD.
 I have chosen Godaddy to be my DNS provider, the biggest reason behind this is that Azure and Godaddy have a partnership and I want to keep things simple. Godaddy is also big enough for other people to develop nice Terraform plugins, something that is missing in the Swedish DNS providers i have looked in to.
 
 ## Why Terraform
@@ -121,7 +121,7 @@ export GODADDY_API_SECRET=MyAPISecret0000000
 
 ### Download the current config
 
-If you followed my setup in [Hugo github CI using azure devops]({{< ref "/posts/azure_hugo_ci.md" >}}), you will also have a current setup.
+If you already have DNS records in Godaddy, you will also have a current setup.
 But since I'm a lazy person and the developer of the plugin have created the feature lets download the current config of to Terraform
 
 ```bash

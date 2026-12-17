@@ -55,9 +55,15 @@ weight = 4
 url = "https://instagram.com/nisse_senap/"
 
 [[params.social]]
+name = "Email"
+icon = "fa-solid fa-envelope fa-2x"
+weight = 5
+url = "mailto:edvin.norling@gmail.com"
+
+[[params.social]]
 name = "RSS"
 icon = "fa-solid fa-rss fa-2x"
-weight = 5
+weight = 6
 url = "https://runningit.se/index.xml"
 rel = "alternate"
 type = "application/rss+xml"
